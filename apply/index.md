@@ -36,13 +36,13 @@ We also invite applications for volunteer <strong>Master's students</strong> pos
 
 <!-- Applications for the full-time laboratory manager position are now closed. Please stay tuned for future opportunities! -->
 
-The Social Interaction & Neural Computation Lab (PI: Shawn Rhoads) at Mount Sinai School of Medicine (New York, NY) is recruiting a <strong>full-time research coordinator</strong> to start in early 2026 (start date flexible). The Research Coordinator will be a critical member of the research team and will be responsible for carrying out day-to-day research operations under the supervision of the Principal Investigator. This opportunity is ideal for individuals who would like to pursue a PhD in computational social neuroscience and/or computational psychiatry.
+The Social Interaction & Neural Computation Lab (PI: Shawn Rhoads) at the Mount Sinai School of Medicine (New York, NY) is hiring <strong>two full-time research coordinators</strong> to start by the end of May 2027 for a two-year minimum commitment. This opportunity is ideal for individuals who would like to pursue a PhD in computational social neuroscience and/or computational psychiatry.
 
-<strong>We will begin reviewing applications on a rolling basis until the role is filled</strong>. To apply, please upload a cover letter and CV [this form](https://forms.gle/yYaJ8tqyRUv1oz2MA).
+To apply, please upload a cover letter and CV to [this form](https://forms.gle/yYaJ8tqyRUv1oz2MA) by <strong>January 17, 2027</strong>. The cover letter should clearly state your prior research background, relevant experience, current research interests, and future goals. 
 
 The Research Coordinator will participate in various projects, including but not limited to the following topics:
 * the neural and computational basis of loneliness
-* dyadic and multi-agent interactions
+* dyadic interactions
 * social learning and decision-making
 * social belief inference
 * affective experiences
@@ -69,7 +69,7 @@ The Research Coordinator will participate in various projects, including but not
 * Experience with neural data collection and/or analysis (e.g., fMRI, stereo EEG)
 * Experience with large-online and/or in-person behavioral data collection
 * Computational skills (e.g., prior coursework in mathematics, programming in Python)
-* Computer science/IT skills
+* Computer/IT skills
 
 {% include section.html %}
 
